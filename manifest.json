@@ -1,20 +1,20 @@
 {
-  "name": "Betty Nails",
-  "short_name": "Betty Nails",
+  "name": "gels_adne",
+  "short_name": "gels_adne",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/bettynails/",
-  "scope": "/bettynails/",
+  "start_url": "/gels_adne/",
+  "scope": "/gels_adne/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/bettynails/icons/icon-192x192.png",
+      "src": "/gels_adne/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/bettynails/icons/icon-512x512.png",
+      "src": "/gels_adne/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
